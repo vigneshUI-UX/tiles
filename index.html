@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiles World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#555;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.banner{
+    background:url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200") center;
+    background-size:cover;
+    height:350px;
+    color:rgb(58, 57, 57);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+    animation:bounce 2s infinite alternate;
+}
+@keyframes bounce {
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(-20px);
+    }   
+}
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:30px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+}
+
+.card h3{
+    margin:10px;
+}
+
+.card p{
+    padding:10px;
+}
+
+button{
+    background:#333;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin:15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:orange;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+.contact{
+    background:#f5f5f5;
+    padding:50px;
+    text-align:center;
+}
+
+.contact h2{
+    color:#d4af37;
+    margin-bottom:20px;
+}
+.contact button{
+    background:#d4af37;
+    color:white;
+    border:none;
+    padding:12px 25px;
+}
+input, textarea{
+    width:60%;
+    padding:12px;
+    margin:10px;
+}
+.contact{
+    background:#7e7d7d;
+    padding:50px;
+    text-align:center;
+    border-radius: 30px;
+    margin: 100px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Tiles World</h1>
+    <p>Beautiful Tiles for Every Home</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="banner">
+    Premium Floor & Wall Tiles
+</div>
+    <h3 style ="text-align:center; padding:20px; color: #7e7d7d;">Transform your space with our exquisite tile collection. Modern wall tiles with premium quality</h3>
+</p>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://www.architectandinteriorsindia.com/cloud/2023/08/28/image-1.png" alt="Floor Tile">
+        <h3>Floor Tiles</h3>
+        <p>Stylish and durable floor tiles for your home.</p>
+        <button>View More</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400" alt="Wall Tile">
+        <h3>Wall Tiles</h3>
+        <p>Modern wall tiles with premium quality.</p>
+        <button>View More</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400" alt="Bathroom Tile">
+        <h3>Bathroom Tiles</h3>
+        <p>Elegant waterproof tiles for bathrooms.</p>
+        <button>View More</button>
+    </div>
+
+</div>
+<section class="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+<button>Send Message</button>
+</form>
+</section>
+
+<footer>
+    <p>Elegant waterproof tiles for your home</p>
+</footer>
+
+</body>
+</html>
